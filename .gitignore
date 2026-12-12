@@ -1,0 +1,5 @@
+*.pcap
+*.pcapng
+scans/*
+!scans/.gitkeep
+.DS_Store
